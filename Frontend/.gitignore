@@ -24,17 +24,3 @@ dist-ssr
 *.sw?
 
 
-# Node modules
-node_modules/
-
-# Environment variables
-.env
-
-# Vite cache
-.vite/
-
-# Local development files
-*.local
-
-# Logs
-*.log
